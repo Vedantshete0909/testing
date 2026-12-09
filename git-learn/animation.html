@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        
+
+
+        .ball{
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(red,orange,blueviolet);
+            border-radius: 50%;
+            animation: ballmovement 2s linear 2s 5 alternate forwards;
+        }
+        @keyframes ballmovement {
+            0%{
+                left:0px;
+                top: 70px;
+                transform: translateX(0px) translateY(0px);
+                background-color: blueviolet;
+                scale: 1;
+                
+
+            }
+            25%{
+                 left: 30px;
+                top: 400px;
+                transform: translateX(100px) translate(100px);
+                background-color: rgb(17, 194, 222);
+                scale: 1.5;
+
+            }
+            50%{
+                left:200px;
+                top: 100px;
+                background-color: orange;
+                transform: translateX(50vw) translateY(900px);
+                scale: 2;
+            }
+            75%{
+                left:200px;
+                top: 100px;
+                background-color: rgb(221, 23, 191);
+                transform: translateX(90vw) translateY(100px);
+                scale: 2.5;
+            }
+            100%{
+                left:200px;
+                top: 100px;
+                background-color: rgb(237, 219, 13);
+                transform: translateX(1800px) translateY(0px);
+                scale: 3;
+            }
+
+
+        }
+    </style>
+</head>
+<body>
+    <div class="ball">
+
+    </div>
+</body>
+</html>
